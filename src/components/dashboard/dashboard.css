@@ -1,0 +1,167 @@
+/* ===== GLOBAL STYLES ===== */
+body {
+  background-color: #0d1117;
+  color: #ffffff;
+  font-family: "Segoe UI", Roboto, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== DASHBOARD WRAPPER ===== */
+#dashboard {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* ===== ASIDES ===== */
+#dashboard aside {
+  flex: 1 1 250px;
+  background-color: #161b22;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.05);
+}
+
+#dashboard aside h3 {
+  border-bottom: 1px solid #30363d;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+#dashboard aside div {
+  margin-bottom: 15px;
+}
+
+#dashboard aside h4 {
+  color: #58a6ff;
+  font-size: 1rem;
+  margin: 0;
+}
+
+#dashboard aside p {
+  color: #c9d1d9;
+  font-size: 0.9rem;
+  margin-top: 4px;
+}
+
+/* ===== MAIN (Your Repositories) ===== */
+#dashboard main {
+  flex: 2 1 400px;
+  background-color: #161b22;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.05);
+}
+
+#dashboard main h2 {
+  border-bottom: 1px solid #30363d;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+}
+
+/* Search bar */
+#search {
+  margin-bottom: 20px;
+}
+
+#search input {
+  width: 90%;
+  padding: 10px 12px;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  background-color: #0d1117;
+  color: #ffffff;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+#search input:focus {
+  border-color: #58a6ff;
+}
+
+/* Repository Cards */
+#dashboard main div {
+  background-color: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 12px;
+  transition: all 0.3s ease;
+}
+
+#dashboard main div:hover {
+  transform: translateY(-3px);
+  background-color: #1c2128;
+  border-color: #58a6ff;
+}
+
+#dashboard main h4 {
+  margin: 0 0 5px;
+  color: #58a6ff;
+  font-size: 1rem;
+}
+
+#dashboard main p {
+  color: #c9d1d9;
+  font-size: 0.9rem;
+}
+
+/* ===== UPCOMING EVENTS ===== */
+#dashboard aside ul {
+  list-style: none;
+  padding: 0;
+}
+
+#dashboard aside li {
+  margin-bottom: 10px;
+  color: #c9d1d9;
+  font-size: 0.95rem;
+}
+
+#dashboard aside li::before {
+  content: "• ";
+  color: #58a6ff;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  #dashboard {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #dashboard aside,
+  #dashboard main {
+    width: 100%;
+    max-width: 700px;
+  }
+}
+
+@media (max-width: 600px) {
+  #dashboard {
+    padding: 10px;
+  }
+
+  #dashboard aside,
+  #dashboard main {
+    padding: 15px;
+  }
+
+  #search input {
+    font-size: 0.9rem;
+  }
+
+  #dashboard main h2,
+  #dashboard aside h3 {
+    font-size: 1.1rem;
+  }
+}
